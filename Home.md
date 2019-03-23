@@ -4,11 +4,9 @@ Welcome to the 255392-STIW3054-A182-A1-Redo wiki!
 
 ### Output
 ![](https://github.com/prevenkumar/255392-STIW3054-A182-A1-Redo/issues/1#issue-424519891)
-![](https://github.com/prevenkumar/255392-STIW3054-A182-A1-Redo/issues/1#issuecomment-475884997)
-![](https://github.com/prevenkumar/255392-STIW3054-A182-A1-Redo/issues/1#issuecomment-475885029)
 
 ### Class Diagram
-![](https://github.com/prevenkumar/255392-STIW3054-A182-A1-Redo/issues/1#issuecomment-475885060)
+
 
 
 ### References
