@@ -3,11 +3,12 @@ Welcome to the 255392-STIW3054-A182-A1-Redo wiki!
 # Software Effort Estimation Calculator
 
 ### Output
-[[https://github.com/prevenkumar/255392-STIW3054-A182-A1-Redo/issues/1#issue-424519891]]
+![output1](https://user-images.githubusercontent.com/43874246/54869023-e826c480-4dcd-11e9-91ed-fd94e2bde55d.PNG)
+![output2](https://user-images.githubusercontent.com/43874246/54869217-74d28200-4dd0-11e9-8000-6f17db08ab09.PNG)
+![output3](https://user-images.githubusercontent.com/43874246/54869221-81ef7100-4dd0-11e9-8219-4dc20e822a5b.PNG)
 
 ### Class Diagram
-
-
+![ClassDiagram](https://user-images.githubusercontent.com/43874246/54869228-903d8d00-4dd0-11e9-8d42-d4fa85238389.PNG)
 
 ### References
 https://www.mkyong.com/tutorials/maven-tutorials/
